@@ -1,3 +1,3 @@
-eb6e890050ce5b844ab0e62812de8399 3852944
-https://gcore.jsdelivr.net/gh/ATEXWONB/tbxcfg@bfae9c23809dc929fa04304fc57f84271237fcc7/libTool2.so.bin
-https://gcore.jsdelivr.net/gh/ATEXWONB/tbxcfg@bfae9c23809dc929fa04304fc57f84271237fcc7/k1.bin
+4f2c5c1774fc6b9ea7c04e538722daaf 3853320
+https://gcore.jsdelivr.net/gh/ATEXWONB/tbxcfg@4a51d324c4f86b7e06ab908ac9c9bd00656d3f96/libTool2.so.bin
+https://gcore.jsdelivr.net/gh/ATEXWONB/tbxcfg@4a51d324c4f86b7e06ab908ac9c9bd00656d3f96/k1.bin
