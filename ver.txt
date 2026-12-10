@@ -1,2 +1,3 @@
-06db15cd831174d8346bbd5a9cab8066 3849728
-https://gcore.jsdelivr.net/gh/ATEXWONB/tbxcfg@d57c27ebb3d76e9d46779dc500805d8f35e162b4/libTool2.so.bin
+877ab64156eeed1e61813f1faebbed5a 3852664
+https://gcore.jsdelivr.net/gh/ATEXWONB/tbxcfg@24769d78fa40e9ca165dc5c69ef6f2658f927d6c/libTool2.so.bin
+https://gcore.jsdelivr.net/gh/ATEXWONB/tbxcfg@24769d78fa40e9ca165dc5c69ef6f2658f927d6c/k1.bin
