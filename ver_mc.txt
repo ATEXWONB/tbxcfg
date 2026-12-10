@@ -1,0 +1,3 @@
+e43cf1edf6b5658fbf081ef8f3376253 3776304
+https://gh-proxy.com/https://raw.githubusercontent.com/ATEXWONB/tbxcfg/047c781caa85ee31af4f4d1129ebe8a5f95cddef/libToolMC.so.bin
+https://gh-proxy.com/https://raw.githubusercontent.com/ATEXWONB/tbxcfg/047c781caa85ee31af4f4d1129ebe8a5f95cddef/k1.bin
