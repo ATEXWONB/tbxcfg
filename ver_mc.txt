@@ -1,3 +1,3 @@
-00b634ee81d190e06b46d8fbf1b80f1a 3777216
-https://gh-proxy.com/https://raw.githubusercontent.com/ATEXWONB/tbxcfg/ad03a21c0bdb668aefebc76479d2280c6e2fdd9b/libToolMC.so.bin
-https://gh-proxy.com/https://raw.githubusercontent.com/ATEXWONB/tbxcfg/ad03a21c0bdb668aefebc76479d2280c6e2fdd9b/k1.bin
+8841f192606189d6fe378dea5e3a7220 3777288
+https://gh-proxy.com/https://raw.githubusercontent.com/ATEXWONB/tbxcfg/de4ab3573cb23b869ebaef438f1e027548f7fbbb/libToolMC.so.bin
+https://gh-proxy.com/https://raw.githubusercontent.com/ATEXWONB/tbxcfg/de4ab3573cb23b869ebaef438f1e027548f7fbbb/k1.bin
